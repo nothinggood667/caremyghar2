@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en" id="html-root">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title id="meta-title">About CareMyGhar — 0% Commission Home Services Network in Uttar Pradesh</title>
+  <meta name="description" content="Learn about CareMyGhar's 0% middleman commission mission, direct verified Mistris, public safety records, and nearby Hardware Shops across Uttar Pradesh." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-page: #f4f6f9;
+      --bg-canvas: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --ink-950: #090d16;
+      --ink-900: #0f172a;
+      --ink-700: #334155;
+      --ink-600: #475569;
+      --ink-500: #64748b;
+      --ink-400: #94a3b8;
+      --border-hairline: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --emerald-600: #059669;
+      --emerald-700: #047857;
+      --emerald-50: #ecfdf5;
+      --emerald-100: #d1fae5;
+      --sky-600: #0284c7;
+      --sky-700: #0369a1;
+      --sky-50: #f0f9ff;
+      --sky-100: #e0f2fe;
+      --amber-600: #d97706;
+      --amber-50: #fffbeb;
+      --amber-100: #fef3c7;
+      --rose-600: #e11d48;
+      --rose-50: #fff1f2;
+      --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+      --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.03);
+      --shadow-sm: 0 6px 20px -4px rgba(15, 23, 42, 0.055), 0 1px 3px rgba(15, 23, 42, 0.025);
+      --shadow-md: 0 20px 44px -10px rgba(15, 23, 42, 0.08), 0 4px 14px -2px rgba(15, 23, 42, 0.035);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      max-width: 100%;
+      min-height: 100%;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg-page);
+      color: var(--ink-900);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, a { font-family: inherit; cursor: pointer; }
+    img, svg { max-width: 100%; }
+
+    .ico {
+      width: 18px;
+      height: 18px;
+      display: inline-block;
+      vertical-align: middle;
+      flex-shrink: 0;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .ico-xs { width: 13px; height: 13px; }
+    .ico-sm { width: 15px; height: 15px; }
+    .ico-lg { width: 20px; height: 20px; }
+
+    .page-wrap {
+      min-height: 100vh;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
+
+    .app-shell {
+      width: 100%;
+      max-width: 1060px;
+      min-height: 100vh;
+      background: var(--bg-canvas);
+      display: flex;
+      flex-direction: column;
+      overflow-x: clip;
+    }
+
+    @media (min-width: 1080px) {
+      .app-shell {
+        margin: 24px 0;
+        min-height: calc(100vh - 48px);
+        border-radius: 32px;
+        border: 1px solid var(--border-hairline);
+        box-shadow: var(--shadow-md);
+      }
+    }
+
+    /* Header */
+    .app-header {
+      position: sticky;
+      top: 0;
+      z-index: 35;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    @media (min-width: 680px) {
+      .app-header { padding: 12px 24px; }
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      min-width: 0;
+    }
+    .brand-logo-box {
+      width: 168px;
+      height: 46px;
+      max-width: 48vw;
+      display: inline-flex;
+      align-items: center;
+      overflow: hidden;
+    }
+    .brand-logo-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: left center;
+      display: block;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .back-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink-900);
+      text-decoration: none;
+      min-height: 36px;
+      transition: all 0.16s var(--ease-spring);
+    }
+    .back-pill:hover { background: #ffffff; border-color: var(--border-strong); }
+
+    .lang-pill-switch {
+      display: inline-flex;
+      align-items: center;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: 999px;
+      padding: 3px;
+      min-height: 36px;
+    }
+    .lang-opt-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-500);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+    .lang-opt-btn.active {
+      background: #ffffff;
+      color: var(--ink-950);
+      box-shadow: var(--shadow-xs);
+    }
+
+    /* Hero */
+    .about-hero {
+      background: #ffffff;
+      background-image:
+        radial-gradient(at 92% 8%, rgba(5, 150, 105, 0.08) 0px, transparent 52%),
+        radial-gradient(at 6% 20%, rgba(2, 132, 199, 0.05) 0px, transparent 48%);
+      padding: 28px 16px 26px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    @media (min-width: 680px) {
+      .about-hero { padding: 38px 28px 34px; }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--emerald-50);
+      color: var(--emerald-700);
+      border: 1px solid var(--emerald-100);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 5px 13px;
+      border-radius: 999px;
+    }
+
+    .hero-title {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--ink-950);
+      margin: 12px 0 10px;
+      line-height: 1.2;
+      max-width: 720px;
+    }
+    @media (min-width: 680px) {
+      .hero-title { font-size: 36px; }
+    }
+
+    .hero-sub {
+      font-size: 14px;
+      color: var(--ink-600);
+      line-height: 1.65;
+      margin: 0 0 20px;
+      max-width: 700px;
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    @media (min-width: 640px) {
+      .stats-row { grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    }
+
+    .stat-card {
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      border-radius: 18px;
+      padding: 14px 15px;
+    }
+    .stat-val {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--ink-950);
+      letter-spacing: -0.02em;
+    }
+    .stat-lbl {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink-500);
+      margin-top: 3px;
+    }
+
+    /* Sections */
+    .main-body {
+      flex: 1;
+      padding: 22px 16px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    @media (min-width: 680px) {
+      .main-body { padding: 28px 28px 34px; gap: 28px; }
+    }
+
+    .section-title {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink-950);
+      margin: 0 0 4px;
+    }
+    .section-sub {
+      font-size: 12.5px;
+      color: var(--ink-500);
+      margin: 0 0 14px;
+      line-height: 1.5;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 22px;
+      padding: 18px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 660px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 680px) {
+      .grid-3 { grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    }
+
+    .icon-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .icon-badge.emerald { background: var(--emerald-50); color: var(--emerald-700); }
+    .icon-badge.sky { background: var(--sky-50); color: var(--sky-700); }
+    .icon-badge.amber { background: var(--amber-50); color: var(--amber-600); }
+    .icon-badge.rose { background: var(--rose-50); color: var(--rose-600); }
+
+    .pillar-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 13px;
+    }
+    .pillar-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--ink-950);
+      margin: 0 0 4px;
+    }
+    .pillar-desc {
+      font-size: 12px;
+      color: var(--ink-600);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    .step-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: var(--ink-950);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+
+    .city-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .city-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffffff;
+      border: 1px solid var(--border-hairline);
+      border-radius: 999px;
+      padding: 8px 15px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-900);
+      text-decoration: none;
+      transition: all 0.16s var(--ease-spring);
+    }
+    .city-pill:hover {
+      border-color: var(--emerald-600);
+      color: var(--emerald-700);
+      box-shadow: var(--shadow-xs);
+    }
+
+    /* Buttons */
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .btn {
+      border: none;
+      border-radius: 14px;
+      padding: 10px 16px;
+      font-size: 12.5px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      min-height: 44px;
+      transition: transform 0.14s var(--ease-spring), background 0.14s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-dark { background: var(--ink-950); color: #ffffff; }
+    .btn-emerald { background: var(--emerald-600); color: #ffffff; }
+    .btn-emerald:hover { background: var(--emerald-700); }
+    .btn-outline { background: #ffffff; color: var(--ink-900); border: 1px solid var(--border-strong); }
+
+    /* Dedicated Contact Section at Bottom */
+    .contact-section {
+      background: #ffffff;
+      border: 1px solid var(--border-hairline);
+      border-radius: 26px;
+      padding: 22px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    @media (min-width: 680px) {
+      .contact-section { padding: 28px 26px; }
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 11px;
+      margin-top: 14px;
+    }
+    @media (min-width: 640px) {
+      .contact-grid { grid-template-columns: repeat(2, 1fr); gap: 13px; }
+    }
+
+    .contact-card {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      border-radius: 18px;
+      padding: 14px 15px;
+      text-decoration: none;
+      color: var(--ink-950);
+      transition: all 0.18s var(--ease-spring);
+    }
+    .contact-card:hover {
+      background: #ffffff;
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-sm);
+      transform: translateY(-1px);
+    }
+    .contact-card.wa:hover { border-color: #16a34a; }
+    .contact-card.call:hover { border-color: var(--sky-600); }
+    .contact-card.email:hover { border-color: var(--amber-600); }
+    .contact-card.insta:hover { border-color: #db2777; }
+
+    .contact-meta {
+      min-width: 0;
+      flex: 1;
+    }
+    .contact-label {
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-500);
+    }
+    .contact-value {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--ink-950);
+      margin-top: 2px;
+      word-break: break-word;
+    }
+    .contact-arrow {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--ink-400);
+      flex-shrink: 0;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #ffffff;
+      border-top: 1px solid var(--border-hairline);
+      padding: 18px 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    @media (min-width: 680px) {
+      .site-footer { padding: 20px 28px 26px; }
+    }
+    @media (min-width: 1080px) {
+      .site-footer { border-radius: 0 0 31px 31px; }
+    }
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .footer-links a {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink-600);
+      text-decoration: none;
+    }
+    .footer-links a:hover { color: var(--emerald-700); }
+    .text-11 { font-size: 11px; }
+    .text-muted { color: var(--ink-500); }
+  </style>
+</head>
+<body>
+  <div class="page-wrap">
+    <div class="app-shell">
+
+      <!-- STICKY HEADER -->
+      <header class="app-header">
+        <a href="index.html" class="brand-link" aria-label="CareMyGhar Home">
+          <div class="brand-logo-box">
+            <img src="logo.png" alt="CareMyGhar" class="brand-logo-img" onerror="window.handleBrandLogoFallback(this, 168, 46)" />
+          </div>
+        </a>
+
+        <div class="header-actions">
+          <a href="index.html" class="back-pill" id="header-home-link">
+            <svg class="ico ico-xs" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            <span data-i18n="nav_home">Home</span>
+          </a>
+          <div class="lang-pill-switch" role="group" aria-label="Language">
+            <button type="button" id="lang-btn-en" class="lang-opt-btn active" onclick="setLang('en')">EN</button>
+            <button type="button" id="lang-btn-hi" class="lang-opt-btn" onclick="setLang('hi')">हिंदी</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- HERO -->
+      <section class="about-hero">
+        <span class="eyebrow">
+          <svg class="ico ico-xs" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          <span data-i18n="hero_eyebrow">About CareMyGhar • Uttar Pradesh</span>
+        </span>
+        <h1 class="hero-title" data-i18n="hero_title">Connecting Homes Directly With Trusted Local Mistris — 0% Commission</h1>
+        <p class="hero-sub" data-i18n="hero_sub">
+          CareMyGhar is a direct home-services marketplace and local hardware directory built for families and skilled technicians across Uttar Pradesh. No middlemen, no hidden agency markups — just transparent profiles, public safety records, and direct Call &amp; WhatsApp connections.
+        </p>
+
+        <div class="stats-row">
+          <div class="stat-card">
+            <div class="stat-val" style="color:var(--emerald-700);">0%</div>
+            <div class="stat-lbl" data-i18n="stat_comm">Middleman Commission</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-val">146+</div>
+            <div class="stat-lbl" data-i18n="stat_services">Home Repair Services</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-val">22</div>
+            <div class="stat-lbl" data-i18n="stat_trades">Trade Categories</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-val">5+</div>
+            <div class="stat-lbl" data-i18n="stat_cities">Active UP Cities</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MAIN CONTENT -->
+      <main class="main-body">
+
+        <!-- Mission & Why Us -->
+        <section>
+          <h2 class="section-title" data-i18n="mission_title">Why We Built CareMyGhar</h2>
+          <p class="section-sub" data-i18n="mission_sub">Fair earnings for skilled technicians and complete transparency for homeowners.</p>
+
+          <div class="grid-2">
+            <div class="card pillar-card">
+              <div class="icon-badge emerald">
+                <svg class="ico ico-lg" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+              </div>
+              <div>
+                <h3 class="pillar-title" data-i18n="p1_title">0% Commission, 100% Earnings</h3>
+                <p class="pillar-desc" data-i18n="p1_desc">Customers pay Mistris directly without agency markups. Skilled workers keep every rupee they earn.</p>
+              </div>
+            </div>
+
+            <div class="card pillar-card">
+              <div class="icon-badge sky">
+                <svg class="ico ico-lg" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+              </div>
+              <div>
+                <h3 class="pillar-title" data-i18n="p2_title">Public Safety Records &amp; Reviews</h3>
+                <p class="pillar-desc" data-i18n="p2_desc">Every Mistri has a public ID showing experience, real project photos, ratings, and any customer reports before you book.</p>
+              </div>
+            </div>
+
+            <div class="card pillar-card">
+              <div class="icon-badge amber">
+                <svg class="ico ico-lg" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <h3 class="pillar-title" data-i18n="p3_title">Instant Direct Contact &amp; Job PIN</h3>
+                <p class="pillar-desc" data-i18n="p3_desc">Confirm your booking with our safety check to reveal the Mistri's mobile number, WhatsApp, and a 4-digit Job PIN immediately.</p>
+              </div>
+            </div>
+
+            <div class="card pillar-card">
+              <div class="icon-badge rose">
+                <svg class="ico ico-lg" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              </div>
+              <div>
+                <h3 class="pillar-title" data-i18n="p4_title">Nearby Hardware Shops Directory</h3>
+                <p class="pillar-desc" data-i18n="p4_desc">Quickly locate local stores for electrical wires, CPVC pipes, paints, locks, and spare parts right in your city.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- How It Works -->
+        <section>
+          <h2 class="section-title" data-i18n="how_title">How CareMyGhar Works</h2>
+          <p class="section-sub" data-i18n="how_sub">Three simple steps from problem to direct repair.</p>
+
+          <div class="grid-3">
+            <div class="card">
+              <div class="step-num">1</div>
+              <h3 class="pillar-title" data-i18n="s1_title">Search &amp; Compare</h3>
+              <p class="pillar-desc" data-i18n="s1_desc">Select your city and trade, then compare trust scores, ratings, experience, and starting prices.</p>
+            </div>
+            <div class="card">
+              <div class="step-num">2</div>
+              <h3 class="pillar-title" data-i18n="s2_title">Confirm Booking</h3>
+              <p class="pillar-desc" data-i18n="s2_desc">Acknowledge the safety disclaimer and submit your preferred slot to unlock direct Call &amp; WhatsApp.</p>
+            </div>
+            <div class="card">
+              <div class="step-num">3</div>
+              <h3 class="pillar-title" data-i18n="s3_title">Direct Work &amp; Receipt</h3>
+              <p class="pillar-desc" data-i18n="s3_desc">Verify arrival with the 4-digit Job PIN, pay the Mistri directly, and rate the completed work.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Active Cities -->
+        <section>
+          <h2 class="section-title" data-i18n="cities_title">Active Cities in Uttar Pradesh</h2>
+          <p class="section-sub" data-i18n="cities_sub">Tap any city to explore verified local Mistris.</p>
+          <div class="city-pills" id="city-pills">
+            <a href="Mishtri.html?city=Agra" class="city-pill">Agra</a>
+            <a href="Mishtri.html?city=Aligarh" class="city-pill">Aligarh</a>
+            <a href="Mishtri.html?city=Noida" class="city-pill">Noida</a>
+            <a href="Mishtri.html?city=Ghaziabad" class="city-pill">Ghaziabad</a>
+            <a href="Mishtri.html?city=Lucknow" class="city-pill">Lucknow</a>
+          </div>
+          <div class="cta-row">
+            <a href="Mishtri.html" class="btn btn-emerald" id="cta-find-mistri" data-i18n="btn_find">Find Verified Mistri →</a>
+            <a href="index.html" class="btn btn-dark" id="cta-join" data-i18n="btn_home">Go to Homepage</a>
+            <a href="term.html" class="btn btn-outline" id="cta-terms" data-i18n="btn_terms">Terms &amp; Conditions</a>
+          </div>
+        </section>
+
+        <!-- CONTACT DETAILS SECTION (BOTTOM) -->
+        <section class="contact-section" id="contact">
+          <span class="eyebrow" style="margin-bottom:8px;" data-i18n="contact_eyebrow">Support &amp; Partnerships</span>
+          <h2 class="section-title" data-i18n="contact_title">Contact CareMyGhar</h2>
+          <p class="section-sub" style="margin-bottom:4px;" data-i18n="contact_sub">Have a question, feedback, or need help finding a Mistri? Reach out to our team directly.</p>
+
+          <div class="contact-grid">
+            <!-- WhatsApp -->
+            <a href="https://wa.me/919259296373" target="_blank" rel="noopener noreferrer" class="contact-card wa">
+              <div class="icon-badge emerald">
+                <svg class="ico ico-lg" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </div>
+              <div class="contact-meta">
+                <div class="contact-label">WhatsApp</div>
+                <div class="contact-value">+91 92592 96373</div>
+              </div>
+              <span class="contact-arrow">→</span>
+            </a>
+
+            <!-- Calling -->
+            <a href="tel:+919457979036" class="contact-card call">
+              <div class="icon-badge sky">
+                <svg class="ico ico-lg" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="contact-meta">
+                <div class="contact-label" data-i18n="lbl_calling">Calling</div>
+                <div class="contact-value">+91 94579 79036</div>
+              </div>
+              <span class="contact-arrow">→</span>
+            </a>
+
+            <!-- Email -->
+            <a href="mailto:contact@caremyghar.in" class="contact-card email">
+              <div class="icon-badge amber">
+                <svg class="ico ico-lg" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="contact-meta">
+                <div class="contact-label">Email</div>
+                <div class="contact-value">contact@caremyghar.in</div>
+              </div>
+              <span class="contact-arrow">→</span>
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/caremyghar.in?evlk=MXdwZzNvMDF5OTdi" target="_blank" rel="noopener noreferrer" class="contact-card insta">
+              <div class="icon-badge rose">
+                <svg class="ico ico-lg" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </div>
+              <div class="contact-meta">
+                <div class="contact-label">Instagram</div>
+                <div class="contact-value">@caremyghar.in</div>
+              </div>
+              <span class="contact-arrow">→</span>
+            </a>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- FOOTER -->
+      <footer class="site-footer">
+        <span class="text-11 text-muted">© 2026 CareMyGhar • Direct Verified Home Services Network, Uttar Pradesh</span>
+        <div class="footer-links">
+          <a href="index.html" data-i18n="nav_home">Home</a>
+          <a href="Mishtri.html" id="footer-mistri-link" data-i18n="btn_find_short">Find Mistri</a>
+          <a href="hardwareshop.html" id="footer-hw-link" data-i18n="hw_link">Hardware Shops</a>
+          <a href="term.html" id="footer-term-link" data-i18n="btn_terms">Terms &amp; Conditions</a>
+        </div>
+      </footer>
+
+    </div>
+  </div>
+
+  <script>
+    const LANG_KEY = "cmg_lang";
+    const I18N = {
+      en: {
+        nav_home: "Home",
+        hero_eyebrow: "About CareMyGhar • Uttar Pradesh",
+        hero_title: "Connecting Homes Directly With Trusted Local Mistris — 0% Commission",
+        hero_sub: "CareMyGhar is a direct home-services marketplace and local hardware directory built for families and skilled technicians across Uttar Pradesh. No middlemen, no hidden agency markups — just transparent profiles, public safety records, and direct Call & WhatsApp connections.",
+        stat_comm: "Middleman Commission",
+        stat_services: "Home Repair Services",
+        stat_trades: "Trade Categories",
+        stat_cities: "Active UP Cities",
+        mission_title: "Why We Built CareMyGhar",
+        mission_sub: "Fair earnings for skilled technicians and complete transparency for homeowners.",
+        p1_title: "0% Commission, 100% Earnings",
+        p1_desc: "Customers pay Mistris directly without agency markups. Skilled workers keep every rupee they earn.",
+        p2_title: "Public Safety Records & Reviews",
+        p2_desc: "Every Mistri has a public ID showing experience, real project photos, ratings, and any customer reports before you book.",
+        p3_title: "Instant Direct Contact & Job PIN",
+        p3_desc: "Confirm your booking with our safety check to reveal the Mistri's mobile number, WhatsApp, and a 4-digit Job PIN immediately.",
+        p4_title: "Nearby Hardware Shops Directory",
+        p4_desc: "Quickly locate local stores for electrical wires, CPVC pipes, paints, locks, and spare parts right in your city.",
+        how_title: "How CareMyGhar Works",
+        how_sub: "Three simple steps from problem to direct repair.",
+        s1_title: "Search & Compare",
+        s1_desc: "Select your city and trade, then compare trust scores, ratings, experience, and starting prices.",
+        s2_title: "Confirm Booking",
+        s2_desc: "Acknowledge the safety disclaimer and submit your preferred slot to unlock direct Call & WhatsApp.",
+        s3_title: "Direct Work & Receipt",
+        s3_desc: "Verify arrival with the 4-digit Job PIN, pay the Mistri directly, and rate the completed work.",
+        cities_title: "Active Cities in Uttar Pradesh",
+        cities_sub: "Tap any city to explore verified local Mistris.",
+        btn_find: "Find Verified Mistri →",
+        btn_find_short: "Find Mistri",
+        btn_home: "Go to Homepage",
+        btn_terms: "Terms & Conditions",
+        hw_link: "Hardware Shops",
+        contact_eyebrow: "Support & Partnerships",
+        contact_title: "Contact CareMyGhar",
+        contact_sub: "Have a question, feedback, or need help finding a Mistri? Reach out to our team directly.",
+        lbl_calling: "Calling"
+      },
+      hi: {
+        nav_home: "होम",
+        hero_eyebrow: "CareMyGhar के बारे में • उत्तर प्रदेश",
+        hero_title: "घर और भरोसेमंद स्थानीय मिस्त्री के बीच सीधा संपर्क — 0% कमीशन",
+        hero_sub: "CareMyGhar उत्तर प्रदेश के परिवारों और कुशल मिस्त्रियों के लिए बनाया गया एक सीधा होम-सर्विस नेटवर्क और हार्डवेयर डायरेक्टरी है। कोई बिचौलिया नहीं, कोई छुपा हुआ शुल्क नहीं — सिर्फ पारदर्शी प्रोफ़ाइल, पब्लिक सेफ्टी रिकॉर्ड और सीधा कॉल व WhatsApp संपर्क।",
+        stat_comm: "बिचौलिया कमीशन",
+        stat_services: "घरेलू मरम्मत सेवाएं",
+        stat_trades: "कार्य श्रेणियाँ",
+        stat_cities: "सक्रिय उ.प्र. शहर",
+        mission_title: "हमने CareMyGhar क्यों बनाया",
+        mission_sub: "कुशल मिस्त्रियों को पूरी कमाई और ग्राहकों को पूरा भरोसा व पारदर्शिता देने के लिए।",
+        p1_title: "0% कमीशन, 100% कमाई",
+        p1_desc: "ग्राहक सीधे मिस्त्री को भुगतान करते हैं, कोई एजेंसी चार्ज नहीं लगता और मिस्त्री अपनी पूरी कमाई रखते हैं।",
+        p2_title: "पब्लिक सेफ्टी रिकॉर्ड और रिव्यू",
+        p2_desc: "बुकिंग से पहले हर मिस्त्री की पब्लिक ID, अनुभव, काम की फ़ोटो, रेटिंग और रिपोर्ट्स की जांच की जा सकती है।",
+        p3_title: "तुरंत सीधा संपर्क और जॉब PIN",
+        p3_desc: "सुरक्षा सूचना स्वीकार कर बुकिंग कन्फर्म करते ही मिस्त्री का मोबाइल नंबर, WhatsApp और 4-अंकों का PIN मिल जाता है।",
+        p4_title: "नज़दीकी हार्डवेयर शॉप्स डायरेक्टरी",
+        p4_desc: "अपने शहर में बिजली के तार, CPVC पाइप, पेंट, लॉक और स्पेयर पार्ट्स की स्थानीय दुकानें आसानी से खोजें।",
+        how_title: "CareMyGhar कैसे काम करता है",
+        how_sub: "समस्या से समाधान तक सिर्फ तीन आसान कदम।",
+        s1_title: "खोजें और तुलना करें",
+        s1_desc: "अपना शहर और काम चुनें, फिर ट्रस्ट स्कोर, रेटिंग, अनुभव और शुरुआती कीमत की तुलना करें।",
+        s2_title: "बुकिंग कन्फर्म करें",
+        s2_desc: "सुरक्षा निर्देश स्वीकार करके समय स्लॉट चुनें और तुरंत कॉल व WhatsApp नंबर अनलॉक करें।",
+        s3_title: "सीधा काम और डिजिटल रसीद",
+        s3_desc: "4-अंकों के PIN से मिस्त्री की पहचान करें, सीधा भुगतान करें और काम पूरा होने पर रेटिंग दें।",
+        cities_title: "उत्तर प्रदेश के सक्रिय शहर",
+        cities_sub: "स्थानीय सत्यापित मिस्त्री देखने के लिए किसी भी शहर पर टैप करें।",
+        btn_find: "सत्यापित मिस्त्री खोजें →",
+        btn_find_short: "मिस्त्री खोजें",
+        btn_home: "होम पेज पर जाएं",
+        btn_terms: "नियम एवं शर्तें",
+        hw_link: "हार्डवेयर शॉप्स",
+        contact_eyebrow: "सहायता और पार्टनरशिप",
+        contact_title: "CareMyGhar से संपर्क करें",
+        contact_sub: "कोई सवाल हो, सुझाव हो या मिस्त्री खोजने में मदद चाहिए — हमारी टीम से सीधे संपर्क करें।",
+        lbl_calling: "कॉलिंग"
+      }
+    };
+
+    window.handleBrandLogoFallback = function (imgEl, w = 168, h = 46) {
+      if (!imgEl || !imgEl.parentElement) return;
+      imgEl.onerror = null;
+      imgEl.parentElement.innerHTML = `
+        <div style="width:${w}px; height:${h}px; display:inline-flex; align-items:center; gap:8px;">
+          <div style="width:34px; height:34px; border-radius:11px; background:linear-gradient(145deg,#090d16,#064e3b); display:flex; align-items:center; justify-content:center; flex-shrink:0;">
+            <svg width="20" height="20" viewBox="0 0 44 44" fill="none">
+              <path d="M11 21.5L22 11.8L33 21.5" stroke="#10B981" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M14.5 20.8V30.5H29.5V20.8" stroke="#FFFFFF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div style="display:flex; flex-direction:column; line-height:1.05;">
+            <span style="font-size:17px; font-weight:800; letter-spacing:-0.04em; white-space:nowrap;">
+              <span style="color:#0F172A;">Care</span><span style="color:#059669;">My</span><span style="color:#0F172A;">Ghar</span>
+            </span>
+            <span style="font-size:7.5px; font-weight:800; letter-spacing:0.06em; color:#64748b; text-transform:uppercase;">UTTAR PRADESH</span>
+          </div>
+        </div>
+      `;
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    let currentLang = params.get("lang") || localStorage.getItem(LANG_KEY) || "en";
+    if (currentLang !== "en" && currentLang !== "hi") currentLang = "en";
+
+    function applyLang() {
+      const dict = I18N[currentLang] || I18N.en;
+      document.getElementById("html-root").setAttribute("lang", currentLang);
+      document.getElementById("lang-btn-en").classList.toggle("active", currentLang === "en");
+      document.getElementById("lang-btn-hi").classList.toggle("active", currentLang === "hi");
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.dataset.i18n;
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.title = currentLang === "hi"
+        ? "CareMyGhar के बारे में — 0% कमीशन होम सर्विस नेटवर्क"
+        : "About CareMyGhar — 0% Commission Home Services Network in Uttar Pradesh";
+
+      const l = encodeURIComponent(currentLang);
+      document.getElementById("cta-find-mistri").href = `Mishtri.html?lang=${l}`;
+      document.getElementById("footer-mistri-link").href = `Mishtri.html?lang=${l}`;
+      document.getElementById("footer-hw-link").href = `hardwareshop.html?lang=${l}`;
+      document.getElementById("cta-terms").href = `term.html?lang=${l}`;
+      document.getElementById("footer-term-link").href = `term.html?lang=${l}`;
+      document.querySelectorAll("#city-pills .city-pill").forEach((a) => {
+        const city = a.textContent.trim();
+        a.href = `Mishtri.html?city=${encodeURIComponent(city)}&lang=${l}`;
+      });
+    }
+
+    function setLang(lang) {
+      if (lang !== "en" && lang !== "hi") return;
+      currentLang = lang;
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+      applyLang();
+    }
+
+    applyLang();
+  </script>
+</body>
+</html>

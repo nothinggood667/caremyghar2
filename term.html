@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+DOCTYPE html>
 <html lang="en" id="html-root">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title id="meta-title">About CareMyGhar — 0% Commission Home Services Network in Uttar Pradesh</title>
-  <meta name="description" content="Learn about CareMyGhar's 0% middleman commission mission, direct verified Mistris, public safety records, and nearby Hardware Shops across Uttar Pradesh." />
+  <title id="meta-title">Terms &amp; Conditions — CareMyGhar Uttar Pradesh</title>
+  <meta name="description" content="Read CareMyGhar's Terms &amp; Conditions: homeowner safety rules, 0% commission direct-hiring model, Mistri reporting &amp; verification policy, cancellation limits, and privacy guidelines." />
   <meta name="theme-color" content="#ffffff" />
   <link rel="icon" type="image/png" href="logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -200,25 +200,25 @@
     }
 
     /* Hero */
-    .about-hero {
+    .terms-hero {
       background: #ffffff;
       background-image:
-        radial-gradient(at 92% 8%, rgba(5, 150, 105, 0.08) 0px, transparent 52%),
-        radial-gradient(at 6% 20%, rgba(2, 132, 199, 0.05) 0px, transparent 48%);
-      padding: 28px 16px 26px;
+        radial-gradient(at 92% 8%, rgba(2, 132, 199, 0.06) 0px, transparent 52%),
+        radial-gradient(at 6% 20%, rgba(5, 150, 105, 0.05) 0px, transparent 48%);
+      padding: 26px 16px 24px;
       border-bottom: 1px solid var(--border-hairline);
     }
     @media (min-width: 680px) {
-      .about-hero { padding: 38px 28px 34px; }
+      .terms-hero { padding: 34px 28px 28px; }
     }
 
     .eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: var(--emerald-50);
-      color: var(--emerald-700);
-      border: 1px solid var(--emerald-100);
+      background: var(--sky-50);
+      color: var(--sky-700);
+      border: 1px solid var(--sky-100);
       font-size: 11px;
       font-weight: 800;
       padding: 5px 13px;
@@ -230,138 +230,114 @@
       font-weight: 800;
       letter-spacing: -0.03em;
       color: var(--ink-950);
-      margin: 12px 0 10px;
+      margin: 12px 0 8px;
       line-height: 1.2;
-      max-width: 720px;
     }
     @media (min-width: 680px) {
-      .hero-title { font-size: 36px; }
+      .hero-title { font-size: 34px; }
     }
 
     .hero-sub {
-      font-size: 14px;
+      font-size: 13.5px;
       color: var(--ink-600);
-      line-height: 1.65;
-      margin: 0 0 20px;
-      max-width: 700px;
+      line-height: 1.6;
+      margin: 0 0 12px;
+      max-width: 720px;
     }
 
-    .stats-row {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
-    }
-    @media (min-width: 640px) {
-      .stats-row { grid-template-columns: repeat(4, 1fr); gap: 12px; }
-    }
-
-    .stat-card {
-      background: var(--bg-canvas);
-      border: 1px solid var(--border-hairline);
-      border-radius: 18px;
-      padding: 14px 15px;
-    }
-    .stat-val {
-      font-size: 20px;
-      font-weight: 800;
-      color: var(--ink-950);
-      letter-spacing: -0.02em;
-    }
-    .stat-lbl {
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
       font-size: 11px;
       font-weight: 700;
       color: var(--ink-500);
-      margin-top: 3px;
+    }
+    .meta-pill {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: 999px;
+      padding: 4px 11px;
     }
 
-    /* Sections */
+    /* Quick Jump TOC */
+    .toc-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 16px;
+    }
+    .toc-link {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink-700);
+      background: #ffffff;
+      border: 1px solid var(--border-hairline);
+      border-radius: 999px;
+      padding: 5px 11px;
+      text-decoration: none;
+      transition: all 0.16s var(--ease-spring);
+    }
+    .toc-link:hover {
+      border-color: var(--sky-600);
+      color: var(--sky-700);
+    }
+
+    /* Main Content */
     .main-body {
       flex: 1;
-      padding: 22px 16px 28px;
+      padding: 20px 16px 28px;
       display: flex;
       flex-direction: column;
-      gap: 22px;
+      gap: 14px;
     }
     @media (min-width: 680px) {
-      .main-body { padding: 28px 28px 34px; gap: 28px; }
+      .main-body { padding: 26px 28px 34px; gap: 16px; }
     }
 
-    .section-title {
-      font-size: 19px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      color: var(--ink-950);
-      margin: 0 0 4px;
+    .safety-callout {
+      background: var(--amber-50);
+      border: 1.5px solid #fcd34d;
+      border-radius: 20px;
+      padding: 16px 18px;
+      color: #78350f;
     }
-    .section-sub {
+    .safety-callout-title {
       font-size: 12.5px;
-      color: var(--ink-500);
-      margin: 0 0 14px;
-      line-height: 1.5;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 6px;
+    }
+    .safety-callout p {
+      font-size: 12.5px;
+      margin: 0;
+      line-height: 1.6;
+      font-weight: 600;
     }
 
-    .card {
+    .policy-card {
       background: var(--bg-surface);
       border: 1px solid var(--border-hairline);
       border-radius: 22px;
-      padding: 18px;
+      padding: 18px 20px;
       box-shadow: var(--shadow-xs);
+      scroll-margin-top: 86px;
     }
 
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
-    @media (min-width: 660px) {
-      .grid-2 { grid-template-columns: repeat(2, 1fr); gap: 14px; }
-    }
-
-    .grid-3 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
-    @media (min-width: 680px) {
-      .grid-3 { grid-template-columns: repeat(3, 1fr); gap: 14px; }
-    }
-
-    .icon-badge {
-      width: 40px;
-      height: 40px;
-      border-radius: 13px;
+    .policy-head {
       display: flex;
       align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
+      gap: 10px;
+      margin-bottom: 10px;
     }
-    .icon-badge.emerald { background: var(--emerald-50); color: var(--emerald-700); }
-    .icon-badge.sky { background: var(--sky-50); color: var(--sky-700); }
-    .icon-badge.amber { background: var(--amber-50); color: var(--amber-600); }
-    .icon-badge.rose { background: var(--rose-50); color: var(--rose-600); }
-
-    .pillar-card {
-      display: flex;
-      align-items: flex-start;
-      gap: 13px;
-    }
-    .pillar-title {
-      font-size: 13.5px;
-      font-weight: 800;
-      color: var(--ink-950);
-      margin: 0 0 4px;
-    }
-    .pillar-desc {
-      font-size: 12px;
-      color: var(--ink-600);
-      margin: 0;
-      line-height: 1.55;
-    }
-
-    .step-num {
-      width: 30px;
-      height: 30px;
-      border-radius: 999px;
+    .policy-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
       background: var(--ink-950);
       color: #ffffff;
       font-size: 12px;
@@ -369,129 +345,66 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 10px;
+      flex-shrink: 0;
     }
+    .policy-title {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--ink-950);
+      margin: 0;
+      letter-spacing: -0.015em;
+    }
+    .policy-card p {
+      font-size: 13px;
+      color: var(--ink-700);
+      line-height: 1.65;
+      margin: 0 0 8px;
+    }
+    .policy-card p:last-child { margin-bottom: 0; }
 
-    .city-pills {
+    .policy-list {
+      margin: 6px 0 0;
+      padding-left: 18px;
+      font-size: 13px;
+      color: var(--ink-700);
+      line-height: 1.68;
+    }
+    .policy-list li { margin-bottom: 5px; }
+    .policy-list li:last-child { margin-bottom: 0; }
+
+    /* Contact Card */
+    .contact-card-box {
+      background: linear-gradient(135deg, #ffffff 0%, #ecfdf5 100%);
+      border: 1px solid var(--emerald-100);
+      border-radius: 22px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .contact-pills {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
     }
-    .city-pill {
+    .contact-pill {
       display: inline-flex;
       align-items: center;
       gap: 6px;
       background: #ffffff;
       border: 1px solid var(--border-hairline);
       border-radius: 999px;
-      padding: 8px 15px;
-      font-size: 12.5px;
+      padding: 8px 14px;
+      font-size: 12px;
       font-weight: 700;
       color: var(--ink-900);
       text-decoration: none;
       transition: all 0.16s var(--ease-spring);
     }
-    .city-pill:hover {
+    .contact-pill:hover {
       border-color: var(--emerald-600);
       color: var(--emerald-700);
       box-shadow: var(--shadow-xs);
-    }
-
-    /* Buttons */
-    .cta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 14px;
-    }
-    .btn {
-      border: none;
-      border-radius: 14px;
-      padding: 10px 16px;
-      font-size: 12.5px;
-      font-weight: 800;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      text-decoration: none;
-      min-height: 44px;
-      transition: transform 0.14s var(--ease-spring), background 0.14s ease;
-    }
-    .btn:active { transform: scale(0.98); }
-    .btn-dark { background: var(--ink-950); color: #ffffff; }
-    .btn-emerald { background: var(--emerald-600); color: #ffffff; }
-    .btn-emerald:hover { background: var(--emerald-700); }
-    .btn-outline { background: #ffffff; color: var(--ink-900); border: 1px solid var(--border-strong); }
-
-    /* Dedicated Contact Section at Bottom */
-    .contact-section {
-      background: #ffffff;
-      border: 1px solid var(--border-hairline);
-      border-radius: 26px;
-      padding: 22px 18px;
-      box-shadow: var(--shadow-sm);
-    }
-    @media (min-width: 680px) {
-      .contact-section { padding: 28px 26px; }
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 11px;
-      margin-top: 14px;
-    }
-    @media (min-width: 640px) {
-      .contact-grid { grid-template-columns: repeat(2, 1fr); gap: 13px; }
-    }
-
-    .contact-card {
-      display: flex;
-      align-items: center;
-      gap: 13px;
-      background: var(--bg-canvas);
-      border: 1px solid var(--border-hairline);
-      border-radius: 18px;
-      padding: 14px 15px;
-      text-decoration: none;
-      color: var(--ink-950);
-      transition: all 0.18s var(--ease-spring);
-    }
-    .contact-card:hover {
-      background: #ffffff;
-      border-color: var(--border-strong);
-      box-shadow: var(--shadow-sm);
-      transform: translateY(-1px);
-    }
-    .contact-card.wa:hover { border-color: #16a34a; }
-    .contact-card.call:hover { border-color: var(--sky-600); }
-    .contact-card.email:hover { border-color: var(--amber-600); }
-    .contact-card.insta:hover { border-color: #db2777; }
-
-    .contact-meta {
-      min-width: 0;
-      flex: 1;
-    }
-    .contact-label {
-      font-size: 10.5px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--ink-500);
-    }
-    .contact-value {
-      font-size: 14px;
-      font-weight: 800;
-      color: var(--ink-950);
-      margin-top: 2px;
-      word-break: break-word;
-    }
-    .contact-arrow {
-      font-size: 14px;
-      font-weight: 800;
-      color: var(--ink-400);
-      flex-shrink: 0;
     }
 
     /* Footer */
@@ -526,6 +439,12 @@
     .footer-links a:hover { color: var(--emerald-700); }
     .text-11 { font-size: 11px; }
     .text-muted { color: var(--ink-500); }
+
+    @media print {
+      .app-header, .toc-wrap, .contact-pills, .footer-links { display: none !important; }
+      body, .app-shell { background: #ffffff; box-shadow: none; border: none; margin: 0; }
+      .policy-card { break-inside: avoid; box-shadow: none; }
+    }
   </style>
 </head>
 <body>
@@ -541,7 +460,7 @@
         </a>
 
         <div class="header-actions">
-          <a href="index.html" class="back-pill" id="header-home-link">
+          <a href="index.html" class="back-pill">
             <svg class="ico ico-xs" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
             <span data-i18n="nav_home">Home</span>
           </a>
@@ -553,183 +472,160 @@
       </header>
 
       <!-- HERO -->
-      <section class="about-hero">
+      <section class="terms-hero">
         <span class="eyebrow">
-          <svg class="ico ico-xs" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
-          <span data-i18n="hero_eyebrow">About CareMyGhar • Uttar Pradesh</span>
+          <svg class="ico ico-xs" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span data-i18n="hero_eyebrow">Legal &amp; Safety Guidelines</span>
         </span>
-        <h1 class="hero-title" data-i18n="hero_title">Connecting Homes Directly With Trusted Local Mistris — 0% Commission</h1>
+        <h1 class="hero-title" data-i18n="hero_title">Terms &amp; Conditions</h1>
         <p class="hero-sub" data-i18n="hero_sub">
-          CareMyGhar is a direct home-services marketplace and local hardware directory built for families and skilled technicians across Uttar Pradesh. No middlemen, no hidden agency markups — just transparent profiles, public safety records, and direct Call &amp; WhatsApp connections.
+          Please read these Terms &amp; Conditions carefully before using CareMyGhar to find or offer home repair services across Uttar Pradesh. By creating an account, booking a Mistri, or listing a project, you agree to these guidelines.
         </p>
 
-        <div class="stats-row">
-          <div class="stat-card">
-            <div class="stat-val" style="color:var(--emerald-700);">0%</div>
-            <div class="stat-lbl" data-i18n="stat_comm">Middleman Commission</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-val">146+</div>
-            <div class="stat-lbl" data-i18n="stat_services">Home Repair Services</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-val">22</div>
-            <div class="stat-lbl" data-i18n="stat_trades">Trade Categories</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-val">5+</div>
-            <div class="stat-lbl" data-i18n="stat_cities">Active UP Cities</div>
-          </div>
+        <div class="meta-strip">
+          <span class="meta-pill" data-i18n="meta_updated">Last Updated: December 2026</span>
+          <span class="meta-pill" data-i18n="meta_scope">Scope: Uttar Pradesh, India</span>
+          <span class="meta-pill" data-i18n="meta_model">Model: 0% Commission Direct Directory</span>
         </div>
+
+        <nav class="toc-wrap" aria-label="Sections">
+          <a href="#sec-1" class="toc-link" data-i18n="toc_1">1. Role &amp; 0% Commission</a>
+          <a href="#sec-2" class="toc-link" data-i18n="toc_2">2. Safety Disclaimer</a>
+          <a href="#sec-3" class="toc-link" data-i18n="toc_3">3. Accounts &amp; Conduct</a>
+          <a href="#sec-4" class="toc-link" data-i18n="toc_4">4. Bookings &amp; Job PIN</a>
+          <a href="#sec-5" class="toc-link" data-i18n="toc_5">5. Reporting &amp; Bans</a>
+          <a href="#sec-6" class="toc-link" data-i18n="toc_6">6. Hardware Directory</a>
+          <a href="#sec-7" class="toc-link" data-i18n="toc_7">7. Privacy &amp; Data</a>
+          <a href="#sec-8" class="toc-link" data-i18n="toc_8">8. Contact &amp; Disputes</a>
+        </nav>
       </section>
 
-      <!-- MAIN CONTENT -->
+      <!-- MAIN TERMS CONTENT -->
       <main class="main-body">
 
-        <!-- Mission & Why Us -->
-        <section>
-          <h2 class="section-title" data-i18n="mission_title">Why We Built CareMyGhar</h2>
-          <p class="section-sub" data-i18n="mission_sub">Fair earnings for skilled technicians and complete transparency for homeowners.</p>
-
-          <div class="grid-2">
-            <div class="card pillar-card">
-              <div class="icon-badge emerald">
-                <svg class="ico ico-lg" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
-              </div>
-              <div>
-                <h3 class="pillar-title" data-i18n="p1_title">0% Commission, 100% Earnings</h3>
-                <p class="pillar-desc" data-i18n="p1_desc">Customers pay Mistris directly without agency markups. Skilled workers keep every rupee they earn.</p>
-              </div>
-            </div>
-
-            <div class="card pillar-card">
-              <div class="icon-badge sky">
-                <svg class="ico ico-lg" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
-              </div>
-              <div>
-                <h3 class="pillar-title" data-i18n="p2_title">Public Safety Records &amp; Reviews</h3>
-                <p class="pillar-desc" data-i18n="p2_desc">Every Mistri has a public ID showing experience, real project photos, ratings, and any customer reports before you book.</p>
-              </div>
-            </div>
-
-            <div class="card pillar-card">
-              <div class="icon-badge amber">
-                <svg class="ico ico-lg" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              </div>
-              <div>
-                <h3 class="pillar-title" data-i18n="p3_title">Instant Direct Contact &amp; Job PIN</h3>
-                <p class="pillar-desc" data-i18n="p3_desc">Confirm your booking with our safety check to reveal the Mistri's mobile number, WhatsApp, and a 4-digit Job PIN immediately.</p>
-              </div>
-            </div>
-
-            <div class="card pillar-card">
-              <div class="icon-badge rose">
-                <svg class="ico ico-lg" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-              </div>
-              <div>
-                <h3 class="pillar-title" data-i18n="p4_title">Nearby Hardware Shops Directory</h3>
-                <p class="pillar-desc" data-i18n="p4_desc">Quickly locate local stores for electrical wires, CPVC pipes, paints, locks, and spare parts right in your city.</p>
-              </div>
-            </div>
+        <!-- Important Safety Disclaimer Banner -->
+        <div class="safety-callout">
+          <div class="safety-callout-title">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            <span data-i18n="alert_title">Important Homeowner Safety Notice</span>
           </div>
-        </section>
+          <p data-i18n="alert_body">
+            CareMyGhar acts solely as a direct discovery platform connecting homeowners and independent local Mistris. CareMyGhar shall not be liable for any incident, loss, damage, injury, or payment dispute. Always verify the technician's identity, credentials, and agreed pricing before allowing entry into your home or starting work.
+          </p>
+        </div>
 
-        <!-- How It Works -->
-        <section>
-          <h2 class="section-title" data-i18n="how_title">How CareMyGhar Works</h2>
-          <p class="section-sub" data-i18n="how_sub">Three simple steps from problem to direct repair.</p>
-
-          <div class="grid-3">
-            <div class="card">
-              <div class="step-num">1</div>
-              <h3 class="pillar-title" data-i18n="s1_title">Search &amp; Compare</h3>
-              <p class="pillar-desc" data-i18n="s1_desc">Select your city and trade, then compare trust scores, ratings, experience, and starting prices.</p>
-            </div>
-            <div class="card">
-              <div class="step-num">2</div>
-              <h3 class="pillar-title" data-i18n="s2_title">Confirm Booking</h3>
-              <p class="pillar-desc" data-i18n="s2_desc">Acknowledge the safety disclaimer and submit your preferred slot to unlock direct Call &amp; WhatsApp.</p>
-            </div>
-            <div class="card">
-              <div class="step-num">3</div>
-              <h3 class="pillar-title" data-i18n="s3_title">Direct Work &amp; Receipt</h3>
-              <p class="pillar-desc" data-i18n="s3_desc">Verify arrival with the 4-digit Job PIN, pay the Mistri directly, and rate the completed work.</p>
-            </div>
+        <!-- Section 1 -->
+        <article class="policy-card" id="sec-1">
+          <div class="policy-head">
+            <span class="policy-num">1</span>
+            <h2 class="policy-title" data-i18n="s1_title">Platform Role &amp; 0% Commission Model</h2>
           </div>
-        </section>
+          <p data-i18n="s1_p1">CareMyGhar is a free-to-use digital directory and booking connector that enables homeowners in Uttar Pradesh to discover and contact local independent service providers ("Mistris") directly.</p>
+          <ul class="policy-list" id="s1_list">
+            <li>CareMyGhar charges 0% middleman commission on labour or repair work.</li>
+            <li>All pricing, spare parts costs, warranty promises, and payments are settled directly between the Customer and the Mistri.</li>
+            <li>Mistris are independent service providers — they are not employees, agents, or contractors of CareMyGhar.</li>
+          </ul>
+        </article>
 
-        <!-- Active Cities -->
-        <section>
-          <h2 class="section-title" data-i18n="cities_title">Active Cities in Uttar Pradesh</h2>
-          <p class="section-sub" data-i18n="cities_sub">Tap any city to explore verified local Mistris.</p>
-          <div class="city-pills" id="city-pills">
-            <a href="Mishtri.html?city=Agra" class="city-pill">Agra</a>
-            <a href="Mishtri.html?city=Aligarh" class="city-pill">Aligarh</a>
-            <a href="Mishtri.html?city=Noida" class="city-pill">Noida</a>
-            <a href="Mishtri.html?city=Ghaziabad" class="city-pill">Ghaziabad</a>
-            <a href="Mishtri.html?city=Lucknow" class="city-pill">Lucknow</a>
+        <!-- Section 2 -->
+        <article class="policy-card" id="sec-2">
+          <div class="policy-head">
+            <span class="policy-num">2</span>
+            <h2 class="policy-title" data-i18n="s2_title">Safety Disclaimer &amp; Limitation of Liability</h2>
           </div>
-          <div class="cta-row">
-            <a href="Mishtri.html" class="btn btn-emerald" id="cta-find-mistri" data-i18n="btn_find">Find Verified Mistri →</a>
-            <a href="index.html" class="btn btn-dark" id="cta-join" data-i18n="btn_home">Go to Homepage</a>
-            <a href="term.html" class="btn btn-outline" id="cta-terms" data-i18n="btn_terms">Terms &amp; Conditions</a>
+          <p data-i18n="s2_p1">Because Mistris onboard directly without mandatory offline document collection, users are responsible for exercising personal judgment and safety precautions:</p>
+          <ul class="policy-list" id="s2_list">
+            <li>Always check the Mistri's public profile, ratings, experience, and any public safety reports before booking.</li>
+            <li>Confirm the 4-digit Job PIN and verify the person's identity upon arrival at your doorstep.</li>
+            <li>Avoid leaving valuables unattended during repair visits and confirm total charges before work begins.</li>
+            <li>CareMyGhar is not responsible for property damage, theft, personal injury, incomplete work, or financial disputes arising from direct engagements.</li>
+          </ul>
+        </article>
+
+        <!-- Section 3 -->
+        <article class="policy-card" id="sec-3">
+          <div class="policy-head">
+            <span class="policy-num">3</span>
+            <h2 class="policy-title" data-i18n="s3_title">User Accounts &amp; Acceptable Conduct</h2>
           </div>
-        </section>
+          <ul class="policy-list" id="s3_list">
+            <li>You must provide accurate name, active mobile number, city, and local address details when creating a Customer or Mistri Partner profile.</li>
+            <li>Fake profiles, spam listings, misleading service charges, abusive language, or harassment are strictly prohibited.</li>
+            <li>Users may delete their CareMyGhar account permanently anytime from the My Info section.</li>
+          </ul>
+        </article>
 
-        <!-- CONTACT DETAILS SECTION (BOTTOM) -->
-        <section class="contact-section" id="contact">
-          <span class="eyebrow" style="margin-bottom:8px;" data-i18n="contact_eyebrow">Support &amp; Partnerships</span>
-          <h2 class="section-title" data-i18n="contact_title">Contact CareMyGhar</h2>
-          <p class="section-sub" style="margin-bottom:4px;" data-i18n="contact_sub">Have a question, feedback, or need help finding a Mistri? Reach out to our team directly.</p>
+        <!-- Section 4 -->
+        <article class="policy-card" id="sec-4">
+          <div class="policy-head">
+            <span class="policy-num">4</span>
+            <h2 class="policy-title" data-i18n="s4_title">Bookings, Contact Reveal &amp; Digital Receipts</h2>
+          </div>
+          <ul class="policy-list" id="s4_list">
+            <li>To confirm a booking, customers must acknowledge the bilingual safety disclaimer shown in the booking form.</li>
+            <li>Upon confirmation, the Mistri's registered mobile number (and alternate number if provided), WhatsApp link, and a 4-digit Job PIN unlock for direct coordination.</li>
+            <li>Digital Work Receipts generated on CareMyGhar summarize booking details and base service fees for reference only; they are not GST tax invoices issued by CareMyGhar.</li>
+          </ul>
+        </article>
 
-          <div class="contact-grid">
-            <!-- WhatsApp -->
-            <a href="https://wa.me/919259296373" target="_blank" rel="noopener noreferrer" class="contact-card wa">
-              <div class="icon-badge emerald">
-                <svg class="ico ico-lg" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-              </div>
-              <div class="contact-meta">
-                <div class="contact-label">WhatsApp</div>
-                <div class="contact-value">+91 92592 96373</div>
-              </div>
-              <span class="contact-arrow">→</span>
-            </a>
+        <!-- Section 5 -->
+        <article class="policy-card" id="sec-5">
+          <div class="policy-head">
+            <span class="policy-num">5</span>
+            <h2 class="policy-title" data-i18n="s5_title">Public Reporting, Blue Tick &amp; Cancellation Policy</h2>
+          </div>
+          <ul class="policy-list" id="s5_list">
+            <li>Customers can submit public safety or service reports on a Mistri's ID for issues such as overcharging, unprofessional conduct, no-show, poor work, or fake profiles.</li>
+            <li><strong>1 or more active reports:</strong> The Mistri's Verified Blue Tick badge is removed and the report remains publicly visible on their ID.</li>
+            <li><strong>4 or more active reports:</strong> The Mistri account is automatically blocked from appearing in search results and receiving new bookings.</li>
+            <li><strong>Consecutive cancellations:</strong> Reaching 6 consecutive cancellations triggers a temporary 2-month account restriction.</li>
+            <li>False or malicious reporting intended to harm a genuine Mistri may result in account suspension.</li>
+          </ul>
+        </article>
 
-            <!-- Calling -->
-            <a href="tel:+919457979036" class="contact-card call">
-              <div class="icon-badge sky">
-                <svg class="ico ico-lg" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              </div>
-              <div class="contact-meta">
-                <div class="contact-label" data-i18n="lbl_calling">Calling</div>
-                <div class="contact-value">+91 94579 79036</div>
-              </div>
-              <span class="contact-arrow">→</span>
-            </a>
+        <!-- Section 6 -->
+        <article class="policy-card" id="sec-6">
+          <div class="policy-head">
+            <span class="policy-num">6</span>
+            <h2 class="policy-title" data-i18n="s6_title">Nearby Hardware Shops Directory</h2>
+          </div>
+          <p data-i18n="s6_p1">CareMyGhar also lists local hardware stores for convenience (wires, pipes, paints, locks, and spare parts). Product availability, pricing, authenticity, billing, and returns are handled solely by the respective store.</p>
+        </article>
 
-            <!-- Email -->
-            <a href="mailto:contact@caremyghar.in" class="contact-card email">
-              <div class="icon-badge amber">
-                <svg class="ico ico-lg" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              </div>
-              <div class="contact-meta">
-                <div class="contact-label">Email</div>
-                <div class="contact-value">contact@caremyghar.in</div>
-              </div>
-              <span class="contact-arrow">→</span>
-            </a>
+        <!-- Section 7 -->
+        <article class="policy-card" id="sec-7">
+          <div class="policy-head">
+            <span class="policy-num">7</span>
+            <h2 class="policy-title" data-i18n="s7_title">Privacy, Data &amp; Notifications</h2>
+          </div>
+          <ul class="policy-list" id="s7_list">
+            <li>Account sign-in and profile data are stored securely using Firebase Authentication and Realtime Database, and uploaded photos are hosted via Cloudinary.</li>
+            <li>Browser notifications (when allowed) are used only for Welcome messages, booking status updates, reviews, and safety alerts. You can disable them anytime in Chrome site settings.</li>
+            <li>CareMyGhar does not sell your personal contact information to third-party telemarketers.</li>
+          </ul>
+        </article>
 
-            <!-- Instagram -->
-            <a href="https://www.instagram.com/caremyghar.in?evlk=MXdwZzNvMDF5OTdi" target="_blank" rel="noopener noreferrer" class="contact-card insta">
-              <div class="icon-badge rose">
-                <svg class="ico ico-lg" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-              </div>
-              <div class="contact-meta">
-                <div class="contact-label">Instagram</div>
-                <div class="contact-value">@caremyghar.in</div>
-              </div>
-              <span class="contact-arrow">→</span>
-            </a>
+        <!-- Section 8 -->
+        <article class="policy-card" id="sec-8">
+          <div class="policy-head">
+            <span class="policy-num">8</span>
+            <h2 class="policy-title" data-i18n="s8_title">Policy Updates &amp; Governing Law</h2>
+          </div>
+          <p data-i18n="s8_p1">CareMyGhar may update these Terms &amp; Conditions periodically as new features or cities are added. Continued use of the platform indicates acceptance of the revised terms. These terms are governed by the laws of India, with jurisdiction in Uttar Pradesh.</p>
+        </article>
+
+        <!-- Support Contact Box -->
+        <section class="contact-card-box">
+          <div>
+            <h2 class="policy-title" data-i18n="contact_title">Questions or Need to Report an Issue?</h2>
+            <p style="font-size:12.5px; color:var(--ink-600); margin:4px 0 0; line-height:1.5;" data-i18n="contact_sub">Contact the CareMyGhar team directly using any option below.</p>
+          </div>
+          <div class="contact-pills">
+            <a href="https://wa.me/919259296373" target="_blank" rel="noopener noreferrer" class="contact-pill">WhatsApp: +91 92592 96373</a>
+            <a href="tel:+919457979036" class="contact-pill">Call: +91 94579 79036</a>
+            <a href="mailto:contact@caremyghar.in" class="contact-pill">contact@caremyghar.in</a>
+            <a href="https://www.instagram.com/caremyghar.in?evlk=MXdwZzNvMDF5OTdi" target="_blank" rel="noopener noreferrer" class="contact-pill">Instagram @caremyghar.in</a>
           </div>
         </section>
 
@@ -740,9 +636,9 @@
         <span class="text-11 text-muted">© 2026 CareMyGhar • Direct Verified Home Services Network, Uttar Pradesh</span>
         <div class="footer-links">
           <a href="index.html" data-i18n="nav_home">Home</a>
-          <a href="Mishtri.html" id="footer-mistri-link" data-i18n="btn_find_short">Find Mistri</a>
-          <a href="hardwareshop.html" id="footer-hw-link" data-i18n="hw_link">Hardware Shops</a>
-          <a href="term.html" id="footer-term-link" data-i18n="btn_terms">Terms &amp; Conditions</a>
+          <a href="Mishtri.html" id="footer-mistri-link" data-i18n="nav_find">Find Mistri</a>
+          <a href="about.html" id="footer-about-link" data-i18n="nav_about">About</a>
+          <a href="hardwareshop.html" id="footer-hw-link" data-i18n="nav_hw">Hardware Shops</a>
         </div>
       </footer>
 
@@ -754,81 +650,141 @@
     const I18N = {
       en: {
         nav_home: "Home",
-        hero_eyebrow: "About CareMyGhar • Uttar Pradesh",
-        hero_title: "Connecting Homes Directly With Trusted Local Mistris — 0% Commission",
-        hero_sub: "CareMyGhar is a direct home-services marketplace and local hardware directory built for families and skilled technicians across Uttar Pradesh. No middlemen, no hidden agency markups — just transparent profiles, public safety records, and direct Call & WhatsApp connections.",
-        stat_comm: "Middleman Commission",
-        stat_services: "Home Repair Services",
-        stat_trades: "Trade Categories",
-        stat_cities: "Active UP Cities",
-        mission_title: "Why We Built CareMyGhar",
-        mission_sub: "Fair earnings for skilled technicians and complete transparency for homeowners.",
-        p1_title: "0% Commission, 100% Earnings",
-        p1_desc: "Customers pay Mistris directly without agency markups. Skilled workers keep every rupee they earn.",
-        p2_title: "Public Safety Records & Reviews",
-        p2_desc: "Every Mistri has a public ID showing experience, real project photos, ratings, and any customer reports before you book.",
-        p3_title: "Instant Direct Contact & Job PIN",
-        p3_desc: "Confirm your booking with our safety check to reveal the Mistri's mobile number, WhatsApp, and a 4-digit Job PIN immediately.",
-        p4_title: "Nearby Hardware Shops Directory",
-        p4_desc: "Quickly locate local stores for electrical wires, CPVC pipes, paints, locks, and spare parts right in your city.",
-        how_title: "How CareMyGhar Works",
-        how_sub: "Three simple steps from problem to direct repair.",
-        s1_title: "Search & Compare",
-        s1_desc: "Select your city and trade, then compare trust scores, ratings, experience, and starting prices.",
-        s2_title: "Confirm Booking",
-        s2_desc: "Acknowledge the safety disclaimer and submit your preferred slot to unlock direct Call & WhatsApp.",
-        s3_title: "Direct Work & Receipt",
-        s3_desc: "Verify arrival with the 4-digit Job PIN, pay the Mistri directly, and rate the completed work.",
-        cities_title: "Active Cities in Uttar Pradesh",
-        cities_sub: "Tap any city to explore verified local Mistris.",
-        btn_find: "Find Verified Mistri →",
-        btn_find_short: "Find Mistri",
-        btn_home: "Go to Homepage",
-        btn_terms: "Terms & Conditions",
-        hw_link: "Hardware Shops",
-        contact_eyebrow: "Support & Partnerships",
-        contact_title: "Contact CareMyGhar",
-        contact_sub: "Have a question, feedback, or need help finding a Mistri? Reach out to our team directly.",
-        lbl_calling: "Calling"
+        nav_find: "Find Mistri",
+        nav_about: "About",
+        nav_hw: "Hardware Shops",
+        hero_eyebrow: "Legal & Safety Guidelines",
+        hero_title: "Terms & Conditions",
+        hero_sub: "Please read these Terms & Conditions carefully before using CareMyGhar to find or offer home repair services across Uttar Pradesh. By creating an account, booking a Mistri, or listing a project, you agree to these guidelines.",
+        meta_updated: "Last Updated: December 2026",
+        meta_scope: "Scope: Uttar Pradesh, India",
+        meta_model: "Model: 0% Commission Direct Directory",
+        toc_1: "1. Role & 0% Commission",
+        toc_2: "2. Safety Disclaimer",
+        toc_3: "3. Accounts & Conduct",
+        toc_4: "4. Bookings & Job PIN",
+        toc_5: "5. Reporting & Bans",
+        toc_6: "6. Hardware Directory",
+        toc_7: "7. Privacy & Data",
+        toc_8: "8. Contact & Disputes",
+        alert_title: "Important Homeowner Safety Notice",
+        alert_body: "CareMyGhar acts solely as a direct discovery platform connecting homeowners and independent local Mistris. CareMyGhar shall not be liable for any incident, loss, damage, injury, or payment dispute. Always verify the technician's identity, credentials, and agreed pricing before allowing entry into your home or starting work.",
+        s1_title: "Platform Role & 0% Commission Model",
+        s1_p1: "CareMyGhar is a free-to-use digital directory and booking connector that enables homeowners in Uttar Pradesh to discover and contact local independent service providers (\"Mistris\") directly.",
+        s1_list: [
+          "CareMyGhar charges 0% middleman commission on labour or repair work.",
+          "All pricing, spare parts costs, warranty promises, and payments are settled directly between the Customer and the Mistri.",
+          "Mistris are independent service providers — they are not employees, agents, or contractors of CareMyGhar."
+        ],
+        s2_title: "Safety Disclaimer & Limitation of Liability",
+        s2_p1: "Because Mistris onboard directly without mandatory offline document collection, users are responsible for exercising personal judgment and safety precautions:",
+        s2_list: [
+          "Always check the Mistri's public profile, ratings, experience, and any public safety reports before booking.",
+          "Confirm the 4-digit Job PIN and verify the person's identity upon arrival at your doorstep.",
+          "Avoid leaving valuables unattended during repair visits and confirm total charges before work begins.",
+          "CareMyGhar is not responsible for property damage, theft, personal injury, incomplete work, or financial disputes arising from direct engagements."
+        ],
+        s3_title: "User Accounts & Acceptable Conduct",
+        s3_list: [
+          "You must provide accurate name, active mobile number, city, and local address details when creating a Customer or Mistri Partner profile.",
+          "Fake profiles, spam listings, misleading service charges, abusive language, or harassment are strictly prohibited.",
+          "Users may delete their CareMyGhar account permanently anytime from the My Info section."
+        ],
+        s4_title: "Bookings, Contact Reveal & Digital Receipts",
+        s4_list: [
+          "To confirm a booking, customers must acknowledge the bilingual safety disclaimer shown in the booking form.",
+          "Upon confirmation, the Mistri's registered mobile number (and alternate number if provided), WhatsApp link, and a 4-digit Job PIN unlock for direct coordination.",
+          "Digital Work Receipts generated on CareMyGhar summarize booking details and base service fees for reference only; they are not GST tax invoices issued by CareMyGhar."
+        ],
+        s5_title: "Public Reporting, Blue Tick & Cancellation Policy",
+        s5_list: [
+          "Customers can submit public safety or service reports on a Mistri's ID for issues such as overcharging, unprofessional conduct, no-show, poor work, or fake profiles.",
+          "1 or more active reports: The Mistri's Verified Blue Tick badge is removed and the report remains publicly visible on their ID.",
+          "4 or more active reports: The Mistri account is automatically blocked from appearing in search results and receiving new bookings.",
+          "Consecutive cancellations: Reaching 6 consecutive cancellations triggers a temporary 2-month account restriction.",
+          "False or malicious reporting intended to harm a genuine Mistri may result in account suspension."
+        ],
+        s6_title: "Nearby Hardware Shops Directory",
+        s6_p1: "CareMyGhar also lists local hardware stores for convenience (wires, pipes, paints, locks, and spare parts). Product availability, pricing, authenticity, billing, and returns are handled solely by the respective store.",
+        s7_title: "Privacy, Data & Notifications",
+        s7_list: [
+          "Account sign-in and profile data are stored securely using Firebase Authentication and Realtime Database, and uploaded photos are hosted via Cloudinary.",
+          "Browser notifications (when allowed) are used only for Welcome messages, booking status updates, reviews, and safety alerts. You can disable them anytime in Chrome site settings.",
+          "CareMyGhar does not sell your personal contact information to third-party telemarketers."
+        ],
+        s8_title: "Policy Updates & Governing Law",
+        s8_p1: "CareMyGhar may update these Terms & Conditions periodically as new features or cities are added. Continued use of the platform indicates acceptance of the revised terms. These terms are governed by the laws of India, with jurisdiction in Uttar Pradesh.",
+        contact_title: "Questions or Need to Report an Issue?",
+        contact_sub: "Contact the CareMyGhar team directly using any option below."
       },
       hi: {
         nav_home: "होम",
-        hero_eyebrow: "CareMyGhar के बारे में • उत्तर प्रदेश",
-        hero_title: "घर और भरोसेमंद स्थानीय मिस्त्री के बीच सीधा संपर्क — 0% कमीशन",
-        hero_sub: "CareMyGhar उत्तर प्रदेश के परिवारों और कुशल मिस्त्रियों के लिए बनाया गया एक सीधा होम-सर्विस नेटवर्क और हार्डवेयर डायरेक्टरी है। कोई बिचौलिया नहीं, कोई छुपा हुआ शुल्क नहीं — सिर्फ पारदर्शी प्रोफ़ाइल, पब्लिक सेफ्टी रिकॉर्ड और सीधा कॉल व WhatsApp संपर्क।",
-        stat_comm: "बिचौलिया कमीशन",
-        stat_services: "घरेलू मरम्मत सेवाएं",
-        stat_trades: "कार्य श्रेणियाँ",
-        stat_cities: "सक्रिय उ.प्र. शहर",
-        mission_title: "हमने CareMyGhar क्यों बनाया",
-        mission_sub: "कुशल मिस्त्रियों को पूरी कमाई और ग्राहकों को पूरा भरोसा व पारदर्शिता देने के लिए।",
-        p1_title: "0% कमीशन, 100% कमाई",
-        p1_desc: "ग्राहक सीधे मिस्त्री को भुगतान करते हैं, कोई एजेंसी चार्ज नहीं लगता और मिस्त्री अपनी पूरी कमाई रखते हैं।",
-        p2_title: "पब्लिक सेफ्टी रिकॉर्ड और रिव्यू",
-        p2_desc: "बुकिंग से पहले हर मिस्त्री की पब्लिक ID, अनुभव, काम की फ़ोटो, रेटिंग और रिपोर्ट्स की जांच की जा सकती है।",
-        p3_title: "तुरंत सीधा संपर्क और जॉब PIN",
-        p3_desc: "सुरक्षा सूचना स्वीकार कर बुकिंग कन्फर्म करते ही मिस्त्री का मोबाइल नंबर, WhatsApp और 4-अंकों का PIN मिल जाता है।",
-        p4_title: "नज़दीकी हार्डवेयर शॉप्स डायरेक्टरी",
-        p4_desc: "अपने शहर में बिजली के तार, CPVC पाइप, पेंट, लॉक और स्पेयर पार्ट्स की स्थानीय दुकानें आसानी से खोजें।",
-        how_title: "CareMyGhar कैसे काम करता है",
-        how_sub: "समस्या से समाधान तक सिर्फ तीन आसान कदम।",
-        s1_title: "खोजें और तुलना करें",
-        s1_desc: "अपना शहर और काम चुनें, फिर ट्रस्ट स्कोर, रेटिंग, अनुभव और शुरुआती कीमत की तुलना करें।",
-        s2_title: "बुकिंग कन्फर्म करें",
-        s2_desc: "सुरक्षा निर्देश स्वीकार करके समय स्लॉट चुनें और तुरंत कॉल व WhatsApp नंबर अनलॉक करें।",
-        s3_title: "सीधा काम और डिजिटल रसीद",
-        s3_desc: "4-अंकों के PIN से मिस्त्री की पहचान करें, सीधा भुगतान करें और काम पूरा होने पर रेटिंग दें।",
-        cities_title: "उत्तर प्रदेश के सक्रिय शहर",
-        cities_sub: "स्थानीय सत्यापित मिस्त्री देखने के लिए किसी भी शहर पर टैप करें।",
-        btn_find: "सत्यापित मिस्त्री खोजें →",
-        btn_find_short: "मिस्त्री खोजें",
-        btn_home: "होम पेज पर जाएं",
-        btn_terms: "नियम एवं शर्तें",
-        hw_link: "हार्डवेयर शॉप्स",
-        contact_eyebrow: "सहायता और पार्टनरशिप",
-        contact_title: "CareMyGhar से संपर्क करें",
-        contact_sub: "कोई सवाल हो, सुझाव हो या मिस्त्री खोजने में मदद चाहिए — हमारी टीम से सीधे संपर्क करें।",
-        lbl_calling: "कॉलिंग"
+        nav_find: "मिस्त्री खोजें",
+        nav_about: "हमारे बारे में",
+        nav_hw: "हार्डवेयर शॉप्स",
+        hero_eyebrow: "कानूनी और सुरक्षा दिशानिर्देश",
+        hero_title: "नियम एवं शर्तें",
+        hero_sub: "उत्तर प्रदेश में घरेलू मरम्मत सेवाएं लेने या देने के लिए CareMyGhar का उपयोग करने से पहले कृपया इन नियमों और शर्तों को ध्यान से पढ़ें। खाता बनाने, मिस्त्री बुक करने या प्रोजेक्ट जोड़ने पर आप इन दिशानिर्देशों से सहमत होते हैं।",
+        meta_updated: "अंतिम अपडेट: दिसंबर 2026",
+        meta_scope: "क्षेत्र: उत्तर प्रदेश, भारत",
+        meta_model: "मॉडल: 0% कमीशन डायरेक्ट डायरेक्टरी",
+        toc_1: "1. भूमिका और 0% कमीशन",
+        toc_2: "2. सुरक्षा सूचना",
+        toc_3: "3. खाता और व्यवहार",
+        toc_4: "4. बुकिंग और जॉब PIN",
+        toc_5: "5. रिपोर्ट और बैन नीति",
+        toc_6: "6. हार्डवेयर डायरेक्टरी",
+        toc_7: "7. गोपनीयता और डेटा",
+        toc_8: "8. अपडेट और कानून",
+        alert_title: "महत्वपूर्ण ग्राहक सुरक्षा सूचना",
+        alert_body: "CareMyGhar केवल घर मालिकों और स्वतंत्र स्थानीय मिस्त्रियों को सीधे जोड़ने वाला एक डिजिटल प्लेटफ़ॉर्म है। किसी भी दुर्घटना, नुकसान, क्षति, चोट या भुगतान विवाद के लिए CareMyGhar ज़िम्मेदार नहीं होगा। मिस्त्री को अपने घर में बुलाने या काम शुरू करने से पहले उनकी पहचान और शुल्क की स्वयं जांच अवश्य कर लें।",
+        s1_title: "प्लेटफ़ॉर्म की भूमिका और 0% कमीशन मॉडल",
+        s1_p1: "CareMyGhar एक मुफ़्त डिजिटल डायरेक्टरी और बुकिंग कनेक्टर है जो उत्तर प्रदेश के परिवारों को स्थानीय स्वतंत्र मिस्त्रियों से सीधे जोड़ता है।",
+        s1_list: [
+          "CareMyGhar किसी भी मरम्मत या मज़दूरी काम पर 0% बिचौलिया कमीशन लेता है।",
+          "सभी कीमतें, स्पेयर पार्ट्स का खर्च, वारंटी और भुगतान सीधे ग्राहक और मिस्त्री के बीच तय होते हैं।",
+          "मिस्त्री स्वतंत्र सेवा प्रदाता हैं — वे CareMyGhar के कर्मचारी, एजेंट या ठेकेदार नहीं हैं।"
+        ],
+        s2_title: "सुरक्षा अस्वीकरण और ज़िम्मेदारी की सीमा",
+        s2_p1: "क्योंकि मिस्त्री बिना अनिवार्य ऑफलाइन दस्तावेज़ अपलोड के सीधे जुड़ते हैं, इसलिए उपयोगकर्ताओं को स्वयं सावधानी बरतनी चाहिए:",
+        s2_list: [
+          "बुकिंग से पहले मिस्त्री की पब्लिक प्रोफ़ाइल, रेटिंग, अनुभव और किसी भी पब्लिक रिपोर्ट को ज़रूर देखें।",
+          "मिस्त्री के घर पहुंचने पर 4-अंकों का जॉब PIN और उनकी पहचान सत्यापित करें।",
+          "काम के दौरान कीमती सामान सुरक्षित रखें और काम शुरू करने से पहले कुल चार्ज स्पष्ट कर लें।",
+          "सीधे लेन-देन से होने वाले किसी भी संपत्ति नुकसान, चोरी, चोट, अधूरे काम या पैसे के विवाद के लिए CareMyGhar ज़िम्मेदार नहीं होगा।"
+        ],
+        s3_title: "उपयोगकर्ता खाता और स्वीकार्य व्यवहार",
+        s3_list: [
+          "ग्राहक या मिस्त्री पार्टनर प्रोफ़ाइल बनाते समय सही नाम, सक्रिय मोबाइल नंबर, शहर और पता देना आवश्यक है।",
+          "फर्जी प्रोफ़ाइल, स्पैम लिस्टिंग, गलत चार्ज, अभद्र भाषा या उत्पीड़न सख्त वर्जित हैं।",
+          "उपयोगकर्ता कभी भी 'मेरी जानकारी' (My Info) सेक्शन से अपना खाता स्थायी रूप से हटा सकते हैं।"
+        ],
+        s4_title: "बुकिंग, मोबाइल नंबर और डिजिटल रसीद",
+        s4_list: [
+          "बुकिंग कन्फर्म करने के लिए ग्राहक को बुकिंग फ़ॉर्म में दी गई सुरक्षा सूचना स्वीकार करनी होती है।",
+          "बुकिंग कन्फर्म होते ही मिस्त्री का मोबाइल नंबर, WhatsApp लिंक और 4-अंकों का जॉब PIN तुरंत खुल जाता है।",
+          "डिजिटल कार्य रसीद केवल बुकिंग के विवरण और आधार शुल्क के संदर्भ के लिए है; यह CareMyGhar द्वारा जारी GST टैक्स इनवॉइस नहीं है।"
+        ],
+        s5_title: "पब्लिक रिपोर्टिंग, ब्लू टिक और कैंसिलेशन नीति",
+        s5_list: [
+          "ग्राहक ज़्यादा पैसे मांगने, खराब व्यवहार, समय पर न आने, अधूरे काम या फर्जी प्रोफ़ाइल पर मिस्त्री की ID पर पब्लिक रिपोर्ट दर्ज कर सकते हैं।",
+          "1 या अधिक सक्रिय रिपोर्ट: मिस्त्री का Verified Blue Tick हट जाता है और रिपोर्ट उनकी ID पर सार्वजनिक रूप से दिखाई देती है।",
+          "4 या अधिक सक्रिय रिपोर्ट: मिस्त्री का खाता अपने आप सर्च और नई बुकिंग से ब्लॉक हो जाता है।",
+          "लगातार कैंसिलेशन: लगातार 6 बुकिंग रद्द करने पर खाते पर 2 महीने का अस्थायी प्रतिबंध लग सकता है।",
+          "किसी ईमानदार मिस्त्री को नुकसान पहुंचाने के लिए झूठी रिपोर्ट करना खाता निलंबन का कारण बन सकता है।"
+        ],
+        s6_title: "नज़दीकी हार्डवेयर शॉप्स डायरेक्टरी",
+        s6_p1: "सुविधा के लिए CareMyGhar स्थानीय हार्डवेयर दुकानों (तार, पाइप, पेंट, लॉक और स्पेयर पार्ट्स) की जानकारी भी दिखाता है। सामान की उपलब्धता, कीमत, बिलिंग और वापसी की ज़िम्मेदारी पूरी तरह संबंधित दुकानदार की होती है।",
+        s7_title: "गोपनीयता, डेटा और नोटिफिकेशन",
+        s7_list: [
+          "खाता लॉगिन और प्रोफ़ाइल डेटा Firebase Authentication और Realtime Database में, तथा फ़ोटो Cloudinary पर सुरक्षित रूप से रखे जाते हैं।",
+          "ब्राउज़र नोटिफिकेशन (अनुमति मिलने पर) केवल वेलकम संदेश, बुकिंग अपडेट, रिव्यू और सुरक्षा अलर्ट के लिए भेजे जाते हैं। आप इन्हें कभी भी Chrome सेटिंग्स से बंद कर सकते हैं।",
+          "CareMyGhar आपका निजी संपर्क नंबर किसी थर्ड-पार्टी टेलीमार्केटर को नहीं बेचता।"
+        ],
+        s8_title: "नीति में बदलाव और लागू कानून",
+        s8_p1: "CareMyGhar नए फीचर्स या शहरों के जुड़ने पर समय-समय पर इन शर्तों को अपडेट कर सकता है। प्लेटफ़ॉर्म का निरंतर उपयोग संशोधित शर्तों की स्वीकृति माना जाएगा। ये शर्तें भारत के कानूनों के अधीन हैं (न्यायक्षेत्र: उत्तर प्रदेश)।",
+        contact_title: "कोई सवाल है या शिकायत दर्ज करनी है?",
+        contact_sub: "नीचे दिए गए किसी भी माध्यम से CareMyGhar टीम से सीधे संपर्क करें।"
       }
     };
 
@@ -862,24 +818,27 @@
       document.getElementById("html-root").setAttribute("lang", currentLang);
       document.getElementById("lang-btn-en").classList.toggle("active", currentLang === "en");
       document.getElementById("lang-btn-hi").classList.toggle("active", currentLang === "hi");
+
       document.querySelectorAll("[data-i18n]").forEach((el) => {
         const key = el.dataset.i18n;
-        if (dict[key]) el.textContent = dict[key];
+        if (dict[key] && typeof dict[key] === "string") el.textContent = dict[key];
       });
+
+      ["s1_list", "s2_list", "s3_list", "s4_list", "s5_list", "s7_list"].forEach((id) => {
+        const ul = document.getElementById(id);
+        if (ul && Array.isArray(dict[id])) {
+          ul.innerHTML = dict[id].map((item) => `<li>${item}</li>`).join("");
+        }
+      });
+
       document.title = currentLang === "hi"
-        ? "CareMyGhar के बारे में — 0% कमीशन होम सर्विस नेटवर्क"
-        : "About CareMyGhar — 0% Commission Home Services Network in Uttar Pradesh";
+        ? "नियम एवं शर्तें — CareMyGhar उत्तर प्रदेश"
+        : "Terms & Conditions — CareMyGhar Uttar Pradesh";
 
       const l = encodeURIComponent(currentLang);
-      document.getElementById("cta-find-mistri").href = `Mishtri.html?lang=${l}`;
       document.getElementById("footer-mistri-link").href = `Mishtri.html?lang=${l}`;
+      document.getElementById("footer-about-link").href = `about.html?lang=${l}`;
       document.getElementById("footer-hw-link").href = `hardwareshop.html?lang=${l}`;
-      document.getElementById("cta-terms").href = `term.html?lang=${l}`;
-      document.getElementById("footer-term-link").href = `term.html?lang=${l}`;
-      document.querySelectorAll("#city-pills .city-pill").forEach((a) => {
-        const city = a.textContent.trim();
-        a.href = `Mishtri.html?city=${encodeURIComponent(city)}&lang=${l}`;
-      });
     }
 
     function setLang(lang) {
